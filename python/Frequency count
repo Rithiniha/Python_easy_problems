@@ -1,0 +1,7 @@
+def element_count(arr):
+    freq={}
+    for e in arr:
+        freq[e]=freq.get(e,0)+1
+    print(freq)
+list=[50,20,30,10,10,20,40]
+element_count(list)
