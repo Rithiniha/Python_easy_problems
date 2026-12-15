@@ -1,0 +1,19 @@
+def binary_search(arr, t):
+    left = 0
+    right = len(arr) - 1
+    
+    while left <= right:
+        mid = (left + right) // 2
+        if arr[mid] == t:
+            print("Element found at index", mid)
+            break
+        elif arr[mid] < t:
+            left = mid + 1
+        else:
+            right = mid - 1
+    else:
+        print("Element not found")
+
+l = [1, 2, 3, 4, 5]  
+target = 3
+binary_search(l, target)
