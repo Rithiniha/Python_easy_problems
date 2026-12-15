@@ -1,0 +1,10 @@
+def remove_duplicates(arr):
+    result=[]
+    for i in arr:
+        if i not in result:
+            result.append(i)
+    print(result)        
+list=[10,20,30,40,50,10]
+remove_duplicates(list)  
+#print(set(remove_duplicates))
+#print(list(remove_duplicates))
